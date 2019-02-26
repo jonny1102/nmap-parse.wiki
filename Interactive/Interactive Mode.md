@@ -1,4 +1,3 @@
-# Interactive Mode
 The interactive mode loads all nmap XML files into memory and allows them to be filtered via an interactive prompt.
 
 _Note: All examples below use the example XML file located at: https://raw.githubusercontent.com/nmap/nmap/master/zenmap/radialnet/share/sample/nmap_example.xml_

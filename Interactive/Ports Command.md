@@ -1,4 +1,3 @@
-# `ports` Command
 The `ports` command will list all unique TCP and UDP ports open on hosts that match the filter. You can also optionally specify the protocol to display, options are:
 * TCP
 * UDP
