@@ -12,7 +12,6 @@ nmap-parse is a python3 command line nmap XML parser. The default use of the too
 * Show open ports matching filter
 * Show unique ports for specified filter
 * View single host details
-* Ability to create new nessus policy for hosts/ports currently matching filter
 
 ## Prerequisites
 Run the following command to install all prerequisites
